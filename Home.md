@@ -37,4 +37,4 @@ The purpose of this project was to create a Simon says game using the Arduino ki
 
 **Who did what**
 
-We all built the physical project with the Arduino kit we were given. We got together to work on the code. We used Arduino.cc as reference for the incorrectAnswer function and the playTone function. 
+We all built the physical project with the Arduino kit we were given. We got together to work on the code. We used Arduino.cc as reference for the incorrectAnswer function and the playTone function. The team used GroupMe as a form of communication and collaboration then when we were done we uploaded everything to GitHub which resulted in an incorrect contribution breakdown.
