@@ -16,6 +16,14 @@ The purpose of this project was to create a Simon says game using the Arduino ki
 
 ![](https://github.com/paulfnwall/CEN353-Group-10/blob/master/Tinker%20Cad%20Project.png)
 
+**Schematic**
+
+![](https://github.com/paulfnwall/CEN353-Group-10/blob/master/Diagram.png)
+
+**Actual Circuit**
+
+![](https://github.com/paulfnwall/CEN353-Group-10/blob/master/SimonSetup.jpg)
+
 **Parts List**
 * Arduino Uno R3
 * 5 LEDs
@@ -26,8 +34,6 @@ The purpose of this project was to create a Simon says game using the Arduino ki
 * 1 Breadboard
 
 ![](https://github.com/paulfnwall/CEN353-Group-10/blob/master/Parts%20List.png)
-![](https://github.com/paulfnwall/CEN353-Group-10/blob/master/SimonSetup.jpg)
-![](https://github.com/paulfnwall/CEN353-Group-10/blob/master/Diagram.png)
 
 **Who did what**
 
