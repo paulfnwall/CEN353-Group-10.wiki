@@ -22,6 +22,9 @@ Parts List
 * 5 Push buttons
 * 5 10k Ohms resistors
 * 1 Breadboard
+
+![](https://github.com/paulfnwall/CEN353-Group-10/blob/master/SimonSetup.jpg)
+
 Who did what
 
 We all built the physical project with the Arduino kit we were given. We got together to work on the code. We used Arduino.cc as reference for the incorrectAnswer function and the playTone function. 
