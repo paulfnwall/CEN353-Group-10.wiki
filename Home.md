@@ -27,7 +27,7 @@ The purpose of this project was to create a Simon says game using the Arduino ki
 
 ![](https://github.com/paulfnwall/CEN353-Group-10/blob/master/Parts%20List.png)
 ![](https://github.com/paulfnwall/CEN353-Group-10/blob/master/SimonSetup.jpg)
-
+![](CEN353-Group-10/Diagram.png)
 **Who did what**
 
 We all built the physical project with the Arduino kit we were given. We got together to work on the code. We used Arduino.cc as reference for the incorrectAnswer function and the playTone function. 
