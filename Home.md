@@ -23,6 +23,7 @@ Parts List
 * 5 10k Ohms resistors
 * 1 Breadboard
 
+![](https://github.com/paulfnwall/CEN353-Group-10/blob/master/Parts%20List.png)
 ![](https://github.com/paulfnwall/CEN353-Group-10/blob/master/SimonSetup.jpg)
 
 Who did what
