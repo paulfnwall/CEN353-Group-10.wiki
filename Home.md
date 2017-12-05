@@ -14,6 +14,10 @@ How the project works
 <br><br>
 	The user is supposed to press the button next to the LED once it lights up. We get the user input by reading the state of the button. When the user presses a button, the LED associated with the button will light up and the tone associated will play. We need to check if the user pressed the correct button. If they did, we will add another LED to the sequence and repeat. If the user presses the wrong button, we will play the Knight Rider effect. For this, first pin turns on, the next pin turns on, then turn off the previous pin, go through all the LEDs, and repeat going back to the first pin. There is a different sound associated with each LED that will play depending on which LED that lights up. These tones are deeper compared to the tones when playing the game because it sounds nicer. 
 
+TinkerCAD
+
+![](https://github.com/paulfnwall/CEN353-Group-10/blob/master/Tinker%20Cad%20Project.png)
+
 Parts List
 * Arduino Uno R3
 * 5 LEDs
